@@ -412,6 +412,7 @@ body {
 .bm--9  { background: #ad7b6c; }
 .bm--10 { background: #a08075; }
 .bm--11 { background: #8f7f7a; }
+.bm--12 { background: #857a78; }
 .bm[data-label]::after {
   content: attr(data-label);
   position: absolute;
@@ -1232,7 +1233,28 @@ body {
   transform: rotate(18deg);
 }
 
-/* ─────────────────  03 · NAMMA YATRI  ───────────────── */
+/* ─────────────────  03 · SLICE  ───────────────── */
+.page-body--slice {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 36px 48px;
+  align-content: start;
+  grid-template-areas: "entry postit";
+}
+.entry--slice {
+  grid-area: entry;
+  max-width: 62ch;
+}
+.postit--slice {
+  grid-area: postit;
+  width: 250px;
+  transform: rotate(-1.8deg);
+  justify-self: end;
+  align-self: start;
+  margin-top: 10px;
+}
+
+/* ─────────────────  04 · NAMMA YATRI  ───────────────── */
 .page-body--ny {
   display: grid;
   grid-template-columns: 1fr 320px;
@@ -2377,6 +2399,7 @@ a.reach-v:hover { border-bottom-color: var(--red); color: var(--red); }
 
   .page-body--two,
   .page-body--whoami,
+  .page-body--slice,
   .page-body--ny,
   .page-body--juspay,
   .page-body--vahan,
@@ -2402,9 +2425,9 @@ a.reach-v:hover { border-bottom-color: var(--red); color: var(--red); }
   .inv-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
   .postit--toolbox { position: static; width: 100%; max-width: 280px; margin: 16px auto 0; transform: rotate(-1deg); }
 
-  .entry--ny, .entry--juspay, .entry--vahan, .entry--reach { grid-area: auto; }
+  .entry--slice, .entry--ny, .entry--juspay, .entry--vahan, .entry--reach { grid-area: auto; }
   .ny-chart, .juspay-sketch, .form-card, .stamp-block { grid-area: auto; }
-  .postit--ny, .postit--vahan { grid-area: auto; width: 100%; max-width: 280px; }
+  .postit--slice, .postit--ny, .postit--vahan { grid-area: auto; width: 100%; max-width: 280px; }
   .margin-note--juspay, .highlight-note { grid-area: auto; }
 
   .prose { font-size: 17px; }

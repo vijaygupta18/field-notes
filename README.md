@@ -3,8 +3,8 @@
 A handwritten engineer's notebook that doubles as a portfolio.
 
 - **Live:** https://vijaygupta18.github.io/field-notes/
-- **Who:** Vijay Gupta · SDE 2 @ [Namma Yatri](https://nammayatri.in/) · Bengaluru
-- **What's inside:** four years of production backend, written as journal entries — Namma Yatri (scaled 5K → 300K+ rides/day on Haskell/Redis/Kafka), Juspay, Vahan, and a scrapbook of side projects (Vishwakarma, Argus, System Design Simulator, more).
+- **Who:** Vijay Gupta · SDE 2 @ Slice · previously [Namma Yatri](https://nammayatri.in/) · Bengaluru
+- **What's inside:** four years of production backend, written as journal entries — Slice (current), Namma Yatri (scaled 5K → 300K+ rides/day on Haskell/Redis/Kafka), Juspay, Vahan, and a scrapbook of side projects (Vishwakarma, Argus, System Design Simulator, more).
 
 ## Stack
 
